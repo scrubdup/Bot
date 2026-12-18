@@ -128,5 +128,31 @@
     "rights": "",
     "original_audio": false,
     "urgent": false
+  },
+  {
+    "id": "micron-q1-2027-record-results-market-reaction",
+    "date": "2026-12-18",
+    "title": "Micron Posts Record Quarter, but Export and China Risks Hit Premarket Shares",
+    "hook": "Why did Micron fall before the bell after reporting record results?",
+    "caption": "Micron reported record fiscal Q1 2027 revenue of $63.61 billion and guided fiscal Q2 revenue to $68.0 billion, plus or minus $1.5 billion. Reuters reported shares down 6.1% premarket as export controls, China weakness and data-center regulation weighed on sentiment. Source credit: Micron and Reuters.",
+    "tags": "#Micron #Earnings #Semiconductors #StockMarket",
+    "source": "https://investors.micron.com/financials/quarterly-results/",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
+  },
+  {
+    "id": "bitcoin-below-45000-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Bitcoin Falls Below $45,000 as Solana Leads Major-Coin Declines",
+    "hook": "Why did Bitcoin lose $45,000 while Ether held nearly flat?",
+    "caption": "CoinGecko-powered data captured at 6:01 a.m. CT showed Bitcoin at $44,478, down 2.68% over 24 hours; Ether at $1,439, up 0.37%; Solana at $55.26, down 3.06%; and XRP at $0.7593, down 1.05%. Source credit: CoinGecko market data.",
+    "tags": "#Bitcoin #Ethereum #Solana #XRP #Crypto",
+    "source": "https://www.coingecko.com/",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
   }
 ]
