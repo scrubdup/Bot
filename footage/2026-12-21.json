@@ -245,5 +245,18 @@
     "rights": "",
     "original_audio": false,
     "urgent": false
+  },
+  {
+    "id": "us-market-close-fourth-gain-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Nasdaq Clears 25,000 at the Close in Fourth Straight Gain",
+    "hook": "How far above 25,000 did the Nasdaq finish?",
+    "caption": "At the Dec. 21 regular close at 3 p.m. CT, the Nasdaq Composite gained 0.52% to 25,017.28, the S&P 500 rose 0.66% to 7,349.16 and the Dow gained 0.45% to 49,799.83 versus Friday’s close. Closing figures from Reuters and AP.",
+    "tags": "#Nasdaq #SP500 #DowJones #ClosingBell",
+    "source": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
   }
 ]
