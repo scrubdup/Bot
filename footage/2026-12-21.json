@@ -128,5 +128,44 @@
     "rights": "",
     "original_audio": false,
     "urgent": false
+  },
+  {
+    "id": "vistra-amazon-xenergy-1gw-nuclear-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Vistra, Amazon and X-energy Advance a 960-Megawatt Nuclear Project",
+    "hook": "Could twelve small reactors add nearly one gigawatt to the PJM grid?",
+    "caption": "Vistra, Amazon and X-energy announced agreements on December 21 to study a 12-unit Xe-100 project at Beaver Valley in Pennsylvania. The proposed facility targets 960 megawatts, while Amazon also signed a separate 20-year power agreement for the existing plant. Source credit: Vistra.",
+    "tags": "#Vistra #Amazon #NuclearEnergy #StockMarket",
+    "source": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
+  },
+  {
+    "id": "anthropic-nasdaq100-inclusion-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Anthropic Joins the Nasdaq-100 Under the Index’s Fast Entry Rules",
+    "hook": "How did Anthropic enter the Nasdaq-100 so quickly?",
+    "caption": "Nasdaq said Anthropic became a Nasdaq-100 component before the December 21 market open under the index’s Fast Entry provisions, alongside the annual December reconstitution. Source credit: Nasdaq.",
+    "tags": "#Anthropic #Nasdaq100 #ArtificialIntelligence #StockMarket",
+    "source": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
+  },
+  {
+    "id": "crypto-majors-slide-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Bitcoin Slips Below $45,400 as Ether, Solana and XRP Fall",
+    "hook": "Which major crypto lost the most over the last 24 hours?",
+    "caption": "CoinGecko market data captured at 3:43 a.m. CT showed Bitcoin at $45,398, down 2.44% over 24 hours; Ether at $1,498, down 3.57%; Solana at $58.10, down 2.80%; and XRP at $0.763, down 2.80%. Source credit: CoinGecko.",
+    "tags": "#Bitcoin #Ethereum #Solana #XRP #Crypto",
+    "source": "https://www.coingecko.com/",
+    "video": "",
+    "rights": "",
+    "original_audio": false,
+    "urgent": false
   }
 ]
